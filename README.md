@@ -31,7 +31,7 @@ A Sudoku game built with Angular, featuring state management, validation, and co
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/petrovmitko/sudoku.git
 cd sudoku
 
 npm install
