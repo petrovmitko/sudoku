@@ -1,0 +1,28 @@
+<div class="sudoku-wrapper">
+  <h1 class="text-center">SUDOKU</h1>
+
+  @if (loading$ | async) {
+    <div class="main-page main-page-loader">
+      <div class="loader"></div>
+    </div>
+  } @else {
+    <div class="main-page">
+      <app-board
+        [data]="boardData$ | async"
+        [selectedCellData]="selectedCell()"
+        (updateSelectedCell)="updateSelectedCell($event)"
+      ></app-board>
+    </div>
+    <div class="actions-wrapper">
+      <app-action-component
+        [statusMessage]="(status$ | async) ?? ''"
+        [selectedActiveLevel]="currentSelectedLevel"
+        (updateActiveNumber)="changeActiveNumber($event)"
+        (updateLevel)="changeLevel($event)"
+        (validate)="validate()"
+        (solve)="solve()"
+        (newGame)="newGame()"
+      ></app-action-component>
+    </div>
+  }
+</div>

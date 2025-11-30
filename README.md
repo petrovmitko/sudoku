@@ -1,59 +1,62 @@
-# Sudoku
+# 🧩 Sudoku Angular Application
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.0.
+A Sudoku game built with Angular, featuring state management, validation, and comprehensive testing.
 
-## Development server
+## 🚀 Features
 
-To start a local development server, run:
+### Core Functionality
+- **Game Generation** - Generate Sudoku boards with different difficulty levels (Easy, Medium, Hard, Random)
+- **Interactive Gameplay** - Click to select cells and enter numbers (1-9)
+- **Board Validation** - Validate your solution in real-time
+- **Auto-Solve** - Automatically solve the entire puzzle
+- **Difficulty Selection** - Choose from multiple difficulty levels
+
+### Technical Excellence
+- **State Management** - NgRx for predictable state management
+- **Comprehensive Testing** - Unit tests with Jasmine/Karma
+- **Responsive Design** - Works seamlessly on desktop and mobile
+- **Production Ready** - Error handling, loading states, and optimized performance
+- **Type Safety** - Full TypeScript implementation
+
+## 🛠 Tech Stack
+
+- **Framework**: Angular 21
+- **State Management**: NgRx
+- **Testing**: Jasmine, Karma, TestBed
+- **Styling**: SCSS
+- **HTTP Client**: Angular HttpClient
+- **Type Safety**: TypeScript
+
+## 📦 Installation
 
 ```bash
+# Clone the repository
+git clone <repository-url>
+cd sudoku
+
+npm install
+
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
 ng test
+
+ng build
+
 ```
 
-## Running end-to-end tests
+## How to Play 
 
-For end-to-end (e2e) testing, run:
+Start Game: The application loads with a random Sudoku board
 
-```bash
-ng e2e
-```
+Select Difficulty: Choose from Easy, Medium, or Hard difficulty levels
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Play:
 
-## Additional Resources
+-   Click on an empty cell to select it
+-   Press number keys (1-9) or click number buttons to fill the cell
+-   Pre-filled numbers cannot be modified
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Validate: Click "Validate" to check if your solution is correct
+
+Solve: Click "Solve" to automatically complete the puzzle
+

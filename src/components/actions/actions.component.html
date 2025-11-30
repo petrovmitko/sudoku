@@ -1,0 +1,27 @@
+<div class="num-wrap">
+  @for (num of numArray; track $index) {
+    <button class="num-wrap-btn" (click)="setActiveNum(num)">{{ num }}</button>
+  }
+</div>
+<div class="action-box">
+  <div class="level-wrap">
+    @for (level of levelData; track $index) {
+      <button
+        class="level-wrap-btn"
+        [class.active]="selectedActiveLevel() === level"
+        (click)="setActiveLevel(level)"
+      >
+        {{ level }}
+      </button>
+    }
+  </div>
+  <div class="action-wrap">
+    <button class="action-wrap-btn" (click)="callValidate()">{{ actionName.VALIDATE }}</button>
+    <button class="action-wrap-btn" (click)="callSolve()">{{ actionName.SOLVE }}</button>
+    <button class="action-wrap-btn new-board" (click)="callNewGame()">{{ actionName.NEW }}</button>
+  </div>
+</div>
+<div class="info">
+  <p class="info-txt-ttl">Status:</p>
+  <p class="info-msg">{{ statusMessage() }}</p>
+</div>

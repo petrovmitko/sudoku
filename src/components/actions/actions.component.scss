@@ -1,0 +1,105 @@
+@use '../../variables.scss' as *;
+
+.action-box {
+  width: 414px;
+  min-height: 100px;
+  padding: 16px 0;
+  display: flex;
+  @media (max-width: $sm) {
+    width: 324px;
+  }
+}
+
+.num-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 10px;
+  &-btn {
+    width: 42px;
+    margin-right: 4px;
+    &:first-child {
+      margin-left: 4px;
+    }
+    @media (max-width: $sm) {
+      width: 32px;
+    }
+  }
+}
+button {
+  background-color: $white;
+  border: 1px solid $new-game;
+  border-radius: 6px;
+  color: $black;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 0;
+  margin-bottom: 6px;
+  text-align: center;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: $btn-bg;
+}
+
+button:focus-visible {
+  -webkit-box-shadow: none;
+  box-shadow: none;
+}
+
+.level-wrap {
+  width: 100px;
+  display: flex;
+  flex-direction: column;
+  &-btn {
+    width: 80px;
+    cursor: pointer;
+    text-transform: capitalize;
+    &.active {
+      background: $btn-active-bg;
+      color: $white;
+      border-color: $btn-active-bg;
+    }
+  }
+}
+.action-wrap {
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  margin-left: 34px;
+  &-btn {
+    width: 300px;
+    cursor: pointer;
+    text-transform: capitalize;
+    @media (max-width: $sm) {
+      width: 210px;
+    }
+  }
+}
+.new-board {
+  background: $new-game;
+}
+.info {
+  width: 100%;
+  height: 40px;
+  background: $active-cell;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  border-radius: 6px;
+  color: $black;
+  font-weight: 600;
+  position: relative;
+  &-msg {
+    transform: translate(50px, 0);
+  }
+  &-txt-ttl {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translate(0, -50%);
+  }
+}
